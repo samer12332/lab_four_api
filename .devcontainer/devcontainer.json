@@ -1,0 +1,20 @@
+﻿{
+  "name": "Rails Lab 4 API",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "web",
+  "workspaceFolder": "/workspaces/lab_four_api",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "Shopify.ruby-lsp",
+        "castwide.solargraph",
+        "rebornix.Ruby",
+        "GitHub.vscode-pull-request-github",
+        "eamodio.gitlens",
+        "ms-azuretools.vscode-docker",
+        "openai.chatgpt",
+        "humao.rest-client"
+      ]
+    }
+  }
+}
