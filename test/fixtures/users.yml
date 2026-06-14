@@ -1,0 +1,7 @@
+one:
+  name: First User
+  email: first_user@example.com
+
+two:
+  name: Second User
+  email: second_user@example.com
